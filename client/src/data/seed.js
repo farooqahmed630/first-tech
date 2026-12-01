@@ -15,6 +15,84 @@ export const tools = [
 
 export const blogs = [
   {
+    _id: '13', title: '7 AI Tools That Can Help You Earn Money Online in 2026', date: 'Dec 1, 2026', slug: 'ai-tools-earn-money-online-2026', category: 'AI Tools', readTime: '7 min read',
+    excerpt: 'From faceless videos to AI design services — 7 practical ways real people are turning free AI tools into monthly income.',
+    tags: ['Earning', 'AI Tools', 'Online Income'],
+    points: ['Faceless AI video channels with Runway + ElevenLabs', 'AI design services on Fiverr using Canva & Leonardo', 'Freelance writing boosted by ChatGPT and Claude', 'Print-on-demand designs made with AI images'],
+    content: [
+      'AI tools are not just fun to play with — thousands of people are quietly using them to build real side income. The pattern is always the same: pick one skill, let AI do the heavy work, and sell the finished result to people who do not want to learn the tools themselves.',
+      'The most popular route right now is faceless video. Creators use ChatGPT for scripts, ElevenLabs for voiceovers and Runway or stock footage for visuals, then post daily shorts on TikTok and YouTube. Channels in niches like tech facts, history and motivation are growing fast because one person can now do the work of a small team.',
+      'Design services are the second big earner. On Fiverr and Upwork, sellers use Canva AI, Leonardo and Midjourney to deliver logos, thumbnails, product photos and social media packs in hours instead of days. Clients pay for speed and results, not for how long you sat in Photoshop.',
+      'Writers and students are earning too: blog posts, resumes, product descriptions and translation work between Urdu and English are all in demand. AI gives you a strong first draft in minutes, and your editing and judgement are what the client actually pays for.',
+      'Start small and be honest: pick ONE of these routes, practise for two weeks, make three sample pieces, and only then create your gig or channel. The people earning from AI are not using secret tools — they are just consistent with the same free tools you already have.'
+    ]
+  },
+  {
+    _id: '14', title: 'Best AI Apps for Android in 2026: 8 Apps You Should Install Today', date: 'Nov 29, 2026', slug: 'best-ai-apps-android-2026', category: 'AI Tools', readTime: '6 min read',
+    excerpt: 'Your phone is already an AI machine. These 8 Android apps help you write, study, design, edit photos and save hours every week.',
+    tags: ['Android', 'Apps', 'AI Tools'],
+    points: ['ChatGPT & Gemini — your pocket AI assistants', 'Microsoft Copilot — free image creation on mobile', 'Canva — design anything from your phone', 'Grammarly keyboard — better writing everywhere'],
+    content: [
+      'You do not need a laptop to use AI seriously in 2026 — your Android phone is enough. The best AI apps are free, fast and genuinely useful in daily life, not just demos.',
+      'Start with the assistants: the ChatGPT app gives you voice conversations for English practice and quick answers, while Google Gemini is built into most Android phones and can read your photos, summarise videos and plan your day. Microsoft Copilot is the hidden gem — its free image creator is perfect for posters and thumbnails.',
+      'For creators, Canva mobile turns your phone into a design studio: thumbnails, reels covers and presentations in minutes. CapCut with AI captions is the other must-have — add it to any video workflow and your watch time improves because most viewers watch on mute.',
+      'For students and professionals, Grammarly keyboard quietly fixes your English in every app, and note apps with AI summaries turn long lectures and meetings into short revision notes. Photo editors with AI background removal and enhance tools make ordinary phone photos look professional.',
+      'Install two apps this week — one assistant and one creator tool — and use them daily. Within a month you will wonder how you managed without them.'
+    ]
+  },
+  {
+    _id: '15', title: 'ChatGPT vs Gemini vs Claude: Which AI Should You Use in 2026?', date: 'Nov 27, 2026', slug: 'chatgpt-vs-gemini-vs-claude-2026', category: 'Reviews', readTime: '7 min read',
+    excerpt: 'Three AI giants, three different strengths. An honest, simple comparison to help you pick the right one for your work.',
+    tags: ['ChatGPT', 'Gemini', 'Claude', 'Comparison', 'Review'],
+    points: ['ChatGPT — best all-rounder and voice mode', 'Gemini — best with Google apps, photos and YouTube', 'Claude — best for long writing and clean code', 'Free plans compared honestly'],
+    content: [
+      'This is the question every AI user asks: ChatGPT, Gemini or Claude? The honest answer is that all three are excellent — but each one is the best at something different, and picking the right one for your main job saves you time and frustration.',
+      'ChatGPT is the best all-rounder. Its voice mode is the most natural, its answers are balanced for study, work and creativity, and most tutorials on the internet are written for it. If you can only learn one AI, learn this one.',
+      'Gemini wins when your life is inside Google. It summarises YouTube videos from a link, reads your photos, and works inside Gmail and Docs. Android users get it built into the phone, which makes it the most convenient assistant for daily questions.',
+      'Claude is the favourite of writers and programmers. It writes the cleanest long articles, handles big documents calmly, and produces well-organised code. If your work is mostly reading, writing and coding, Claude often feels one step ahead.',
+      'Our practical advice: use the free plans of all three for one week on your real tasks. You will quickly feel which one matches your work — and like most power users, you will probably end up keeping two of them.'
+    ]
+  },
+  {
+    _id: '16', title: 'How to Grow a YouTube Channel Faster with AI Tools', date: 'Nov 25, 2026', slug: 'grow-youtube-channel-ai-tools', category: 'Guides', readTime: '6 min read',
+    excerpt: 'Titles, thumbnails, scripts and analytics — how small creators use AI to compete with big channels in 2026.',
+    tags: ['YouTube', 'Growth', 'Creators', 'Guide'],
+    points: ['Find video ideas viewers actually search for', 'Write titles and hooks with ChatGPT', 'Design click-worthy thumbnails in Canva', 'Use captions and chapters to boost watch time'],
+    content: [
+      'Big YouTube channels have teams. Small creators in 2026 have AI — and used well, it closes most of the gap. Here is how growing channels actually use it, step by step.',
+      'Ideas come first. Instead of guessing, ask ChatGPT or Gemini for 20 video ideas in your niche, then check which ones people are already searching for. One proven topic filmed well beats ten random videos.',
+      'Titles and thumbnails decide whether anyone clicks. Generate ten title options with AI, pick the clearest and most curious one, and design the thumbnail in Canva with big text and one strong image. AI image tools can create the exact visual you imagine when no photo exists.',
+      'Inside the video, AI helps again: scripts with a strong first 10 seconds, automatic captions for silent viewers, and chapters so people can jump to what they need. All three increase watch time, which is what YouTube rewards most.',
+      'Finally, review your numbers with AI: paste your analytics and ask what pattern it sees. Creators who study one report a week and adjust grow steadily — AI just makes that study take five minutes instead of an hour.'
+    ]
+  },
+  {
+    _id: '17', title: 'AI Photo Editing Apps: Turn Ordinary Photos into Pro Shots', date: 'Nov 23, 2026', slug: 'ai-photo-editing-apps-guide', category: 'Guides', readTime: '5 min read',
+    excerpt: 'Remove backgrounds, fix blurry shots and change whole styles in one tap — a beginner guide to AI photo editing on your phone.',
+    tags: ['Photos', 'Editing', 'Apps', 'Guide'],
+    points: ['One-tap background removal for product photos', 'AI enhance fixes blurry and dark images', 'Style filters that actually look natural', 'Free apps that cover 90% of editing needs'],
+    content: [
+      'You no longer need Photoshop skills to make photos look professional. AI photo editors can remove a messy background, sharpen a blurry shot and fix bad lighting in seconds — right on your phone.',
+      'The most useful feature for sellers and creators is background removal. Take a product photo on your bed, remove the background, and place the product on a clean white or designed backdrop. Listings and posts instantly look like they came from a studio.',
+      'AI enhance is the second superpower: old family photos, dark restaurant shots and shaky images come back clearer and brighter. It will not perform miracles on a completely ruined photo, but for everyday pictures the improvement is dramatic.',
+      'Style tools have also matured — convert a photo into a clean cartoon, a cinematic look or a professional headshot style without the fake plastic effect older filters had. Use a light touch: the best edits are the ones nobody notices.',
+      'Start with the free versions, edit ten of your own photos, and compare before and after. Once you see the difference, AI editing becomes a permanent part of your phone toolkit.'
+    ]
+  },
+  {
+    _id: '18', title: '25 ChatGPT Prompts Everyone Should Save in 2026', date: 'Nov 21, 2026', slug: '25-chatgpt-prompts-to-save', category: 'Guides', readTime: '6 min read',
+    excerpt: 'Copy, paste and get better answers instantly — 25 ready prompts for study, work, business, content and daily life.',
+    tags: ['ChatGPT', 'Prompts', 'Tips'],
+    points: ['Study prompts: explain, quiz and summarise', 'Work prompts: emails, plans and reports', 'Business prompts: ideas, offers and replies', 'Content prompts: hooks, scripts and captions'],
+    content: [
+      'The fastest way to get better AI answers is not a better tool — it is better prompts. Save these patterns in your notes app and you will use them every week.',
+      'For study: "Explain [topic] like I am 15, with one real-life example", "Make 10 quiz questions from this text, answers at the end", and "Summarise this chapter into 5 points I must remember before an exam". These three turn any AI into a patient personal tutor.',
+      'For work: "Turn these bullet points into a polite professional email", "Make a realistic weekly plan from this task list", and "Rewrite this paragraph to be shorter and clearer". For business: "Give me 10 content ideas for a page about [topic]", "Write a friendly reply to this customer message" and "Compare these two options in a table with pros and cons".',
+      'For content creators: "Write 5 hooks for a video about [topic], each under 10 words", "Turn this idea into a 30-second script" and "Give me a caption with a question at the end to increase comments". Short, specific prompts like these beat long complicated ones.',
+      'Make the library yours: every time a prompt gives a great answer, save it with a note about when to use it. In a month you will own a personal prompt collection that makes every AI tool twice as powerful.'
+    ]
+  },
+  {
     _id: '1', title: 'ChatGPT 5.0: New Features, Better Experience', date: 'Nov 20, 2026', slug: 'chatgpt-5-new-features', category: 'AI News', readTime: '5 min read',
     excerpt: 'Smarter reasoning, better memory and faster answers — what is actually new in ChatGPT 5.0 and how to get the most out of it.',
     tags: ['ChatGPT', 'AI News', 'Guide'],
